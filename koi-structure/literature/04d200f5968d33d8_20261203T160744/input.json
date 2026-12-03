@@ -1,0 +1,73 @@
+{
+  "run_id": "04d200f5968d33d8_20261203T160744",
+  "query_hash": "04d200f5968d33d8",
+  "question": "How can high-numerical-aperture metalenses be improved?",
+  "created_at": "2026-12-03T16:07:44Z",
+  "status": "staged",
+  "count": 9,
+  "papers": [
+    {
+      "title": "A Metalens with a Near-Unity Numerical Aperture",
+      "url": "https://doi.org/10.1021/acs.nanolett.8b00368",
+      "authors": "Ramón Paniagua-Domínguez, Ye Feng Yu, Egor Khaidarov, Sumin Choi, Victor Leong, Reuben M. Bakker, Xinan Liang, Yuan Hsing Fu, Vytautas Valuckas, Leonid A. Krivitsky, Arseniy I. Kuznetsov",
+      "year": 2018,
+      "abstract": ""
+    },
+    {
+      "title": "Immersion Meta-Lenses at Visible Wavelengths for Nanoscale Imaging",
+      "url": "https://doi.org/10.1021/acs.nanolett.7b00717",
+      "authors": "Wei Ting Chen, Alexander Y. Zhu, Mohammadreza Khorasaninejad, Zhujun Shi, Vyshakh Sanjeev, Federico Capasso",
+      "year": 2017,
+      "abstract": ""
+    },
+    {
+      "title": "Metalenses with Polarization‐Insensitive Adaptive Nano‐Antennas",
+      "url": "https://doi.org/10.1002/lpor.202200268",
+      "authors": "Jianchao Zhang, Haowen Liang, Yong Long, Yongle Zhou, Qian Sun, Qinfei Wu, Xiao Fu, Emiliano R. Martins, Thomas F. Krauss, Juntao Li, Xue‐Hua Wang",
+      "year": 2022,
+      "abstract": ""
+    },
+    {
+      "title": "Anti-aliased metasurfaces beyond the Nyquist limit",
+      "url": "https://doi.org/10.1038/s41467-024-55095-z",
+      "authors": "Seokwoo Kim, Joohoon Kim, Kyungtae Kim, Minsu Jeong, Junsuk Rho",
+      "year": 2025,
+      "abstract": ""
+    },
+    {
+      "title": "Shape optimization for high efficiency metasurfaces: theory and implementation",
+      "url": "https://doi.org/10.1038/s41377-024-01629-5",
+      "authors": "Paulo Dainese, Louis Marra, Davide Cassara, Ary Portes, Jaewon Oh, Jun Yang, Alfonso Palmieri, Janderson Rocha Rodrigues, Ahmed H. Dorrah, Federico Capasso",
+      "year": 2024,
+      "abstract": ""
+    },
+    {
+      "title": "Toward High‐Efficiency Ultrahigh Numerical Aperture Freeform Metalens: From Vector Diffraction Theory to Topology Optimization",
+      "url": "https://doi.org/10.1002/lpor.202200265",
+      "authors": "Di Sang, Mingfeng Xu, Mingbo Pu, Fei Zhang, Yinghui Guo, Xiong Li, Xiaoliang Ma, Yunqi Fu, Xiangang Luo",
+      "year": 2022,
+      "abstract": ""
+    },
+    {
+      "title": "Large-Scale Parametrized Metasurface Design Using Adjoint Optimization",
+      "url": "https://doi.org/10.1021/acsphotonics.0c01058",
+      "authors": "Mahdad Mansouree, Andrew McClung, Sarath Samudrala, Amir Arbabi",
+      "year": 2021,
+      "abstract": ""
+    },
+    {
+      "title": "Ultrahigh Numerical Aperture Metalens at Visible Wavelengths",
+      "url": "https://doi.org/10.1021/acs.nanolett.8b01570",
+      "authors": "Haowen Liang, Qiaoling Lin, Xiangsheng Xie, Qian Sun, Yin Wang, Lidan Zhou, Lin Liu, Xiangyang Yu, Jianying Zhou, Thomas F Krauss, Juntao Li",
+      "year": 2018,
+      "abstract": ""
+    },
+    {
+      "title": "Inverse design enables large-scale high-performance meta-optics reshaping virtual reality",
+      "url": "https://doi.org/10.1038/s41467-022-29973-3",
+      "authors": "Zhaoyi Li, Raphaël Pestourie, Joon-Suh Park, Yao-Wei Huang, Steven G. Johnson, Federico Capasso",
+      "year": 2022,
+      "abstract": ""
+    }
+  ]
+}

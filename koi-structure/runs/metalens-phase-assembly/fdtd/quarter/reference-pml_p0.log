@@ -1,0 +1,104 @@
+All processes are communicating and ready to proceed to simulation...
+CPU threads per process: 1
+Checked out feature at start: 'FDTD_Solutions_engine'
+Checked out HPC license feature: 'FDTD_Solutions_engine'
+Ansys Lumerical 2025 R2 FDTD Solver Version 8.34.4175 (Windows 64bit)
+ expires (month/day/year): 12/31/2035
+using config file: Ansys Licensing set with ANSYSLMD_LICENSE_FILE
+license host: 1055@localhost
+current time: Ср дек 2 22:57:27 2026
+Running on host: M_POD_DESKTOP
+host available memory (GiB) 20.344
+
+All processes are communicating and ready to proceed to simulation...
+Detected 20 processes on 1 host
+This process is the local leader
+Running fsp file: C:\Program Files\Ansys Inc\v252\Lumerical\bin\fdtd-engine-msmpi.exe -t 1 -remote -shared-solve-license QU5TWVNfTElDRU5TSU5HX0NPTlRFWFRfREFUQT08QU5TWVNfTElDRU5TSU5HX0NPTlRFWFRfREFUQT48REFUQT5QRTlMUlZsZlUwbGFSVDRLTVRJNENqd3ZUMHRGV1Y5VFNWcEZQZ284UlU1RFgxTkpXa1UtQ2pFeU9BbzhMMFZPUTE5VFNWcEZQZ284U1ZaZlUwbGFSVDRLT0FvOEwwbFdYMU5KV2tVLUNqeE5VMGRmVTBsYVJUNEtNVE0zQ2p3dlRWTkhYMU5KV2tVLUNqeE5VMGMtQ20xcldFa3lhWFZEUld0bGRWWlVkVjlNUVRoU2JsTk1Remx1TFZWalJFaHBZMFZoWVhabWJtbEtkbWd5TW5NeU5IQjRjRVUwY21KalVWTlhkbGgxVDAxWWVHTkpWWEpMTjJKVWFYRnZZMmRvTlZsdFpYbzJTbXBGYlZvM1NsWlBXbXRuTUhaWFNFVkpSRzlQWjJSQ05qWkRTa3hEZEd4VWJISk9ZMGhSTkZaQ1dtZHdiazAzZWkxSFVHTndabFprYURVd00yUmZTVFF6ZFVOc0xYaG1jRmhtTkdORllrOWhTV014ZEZCcFUzaExhazFzYzJOSmRqRndlR3BDYVhoWldHTlRSVWRKTUdwWGRXZ3pWbkJWY21oR1NIZDVlWEZNTkV0b2VETk1jbFl6YVRoeVVFaEtNVlJ1WkZScGEzWmlja1pSZHpkSFJVNDBjaTE0WDFwSWN6VXpSa2t5UjBOZlozUXhYemxTUzB0blJsWkJUamxuVjFadFIxbDBkVkZUT1dSZk4yRXpVVlF6ZWs5c1NEbEtWbFJVYm1oMlRFa3paWFIxTnpkcGMzY3djMTl0Y25KZldqUkRlRGRKWWtsU2NsUk5hbXBNYlZGV2VIcGtSRmR0VFZVS1BDOU5VMGMtQ2c8L0RBVEE+PC9BTlNZU19MSUNFTlNJTkdfQ09OVEVYVF9EQVRBPgpBTlNZU19MSUNFTlNJTkdfV09SS0ZMT1dfU0VTU0lPTj08REFUQT48SUQ+TV9QT0RfREVTS1RPUF9Db2RleFNhbmRib3hPbmxpbmVfMjUyPC9JRD48L0RBVEE+Cg== C:/Users/podob/Documents/tree/Metalens/koi-structure/runs/metalens-phase-assembly/fdtd/quarter/reference-pml.fsp
+Estimate of memory required: 1.042 GiB
+
+Sharing project file with 19 peer processes on this host
+All processes are communicating and ready to proceed to simulation...
+number of processors is 20
+processors are distributed as: 2x2x5
+Peak CPU memory used by end of initialization: 0.174348 GiB
+Running 3D Simulation
+Starting meshing
+Simulation size in gridpoints: 93 x 93 x 64
+Refined 0 mesh cells (0.000000%)
+Completed meshing!
+Meshing complete in 0.046875 seconds of CPU time
+24% initialized.
+33% initialized.
+Starting meshing
+Simulation size in gridpoints: 93 x 93 x 64
+Refined 0 mesh cells (0.000000%)
+Completed meshing!
+Meshing complete in 0.046875 seconds of CPU time
+57% initialized.
+66% initialized.
+Starting meshing
+Simulation size in gridpoints: 93 x 93 x 64
+Refined 0 mesh cells (0.000000%)
+Completed meshing!
+Meshing complete in 0.046875 seconds of CPU time
+90% initialized.
+99% initialized.
+finished material properties
+Meshing Time: 0.185653 seconds, Init Electrical Material Time: 0.029304 seconds, Init Magnetic Material Time: 0.002814
+Using selected optimization level: 2
+Selecting 3d kernel for splitFieldDirection=0 and optLevel=2
+100% initialized.
+-----------------------------------------
+Beginning initialization of 3D Simulation
+Starting to add sources to simulation
+Adding 3D Mode source propagating in Z
+Starting to add boundary conditions to simulation
+Adding 3D Anti-Symmetric BC
+Adding 3D Parallel BC
+Adding 3D Symmetric BC
+Adding 3D Parallel BC
+Adding 3D PML BC
+Adding 3D Parallel BC
+Starting to add monitors to Simulation
+Adding analysis monitor
+Adding 3D DFT monitor
+Finished initialization of 3D Simulation
+-----------------------------------------
+Peak CPU memory used by end of meshing: 0.242570 GiB
+All processes are communicating and ready to proceed to simulation...
+Starting 7237 total iterations
+0.663248% complete. Elapsed simulation time: 6.63248e-15 secs. Max time remaining: 3 mins, 1 secs. Auto Shutoff: 1
+2.43191% complete. Elapsed simulation time: 2.43191e-14 secs. Max time remaining: 2 mins, 51 secs. Auto Shutoff: 1
+4.20057% complete. Elapsed simulation time: 4.20057e-14 secs. Max time remaining: 2 mins, 47 secs. Auto Shutoff: 0.981785
+5.96923% complete. Elapsed simulation time: 5.96923e-14 secs. Max time remaining: 2 mins, 39 secs. Auto Shutoff: 0.98451
+7.73789% complete. Elapsed simulation time: 7.73789e-14 secs. Max time remaining: 2 mins, 32 secs. Auto Shutoff: 0.983013
+9.50656% complete. Elapsed simulation time: 9.50656e-14 secs. Max time remaining: 2 mins, 26 secs. Auto Shutoff: 1.03937
+11.2752% complete. Elapsed simulation time: 1.12752e-13 secs. Max time remaining: 2 mins, 21 secs. Auto Shutoff: 0.977809
+13.0439% complete. Elapsed simulation time: 1.30439e-13 secs. Max time remaining: 2 mins, 20 secs. Auto Shutoff: 0.463407
+14.8125% complete. Elapsed simulation time: 1.48125e-13 secs. Max time remaining: 2 mins, 18 secs. Auto Shutoff: 0.00379083
+16.5812% complete. Elapsed simulation time: 1.65812e-13 secs. Max time remaining: 2 mins, 17 secs. Auto Shutoff: 0.000446562
+18.3499% complete. Elapsed simulation time: 1.83499e-13 secs. Max time remaining: 2 mins, 17 secs. Auto Shutoff: 0.000155441
+20.1185% complete. Elapsed simulation time: 2.01185e-13 secs. Max time remaining: 2 mins, 14 secs. Auto Shutoff: 0.000131873
+21.8872% complete. Elapsed simulation time: 2.18872e-13 secs. Max time remaining: 2 mins, 14 secs. Auto Shutoff: 0.000137872
+23.6558% complete. Elapsed simulation time: 2.36558e-13 secs. Max time remaining: 2 mins, 11 secs. Auto Shutoff: 0.00013422
+24.9823% complete. Elapsed simulation time: 2.49823e-13 secs. Max time remaining: 2 mins, 10 secs. Auto Shutoff: 0.000106419
+26.751% complete. Elapsed simulation time: 2.6751e-13 secs. Max time remaining: 2 mins, 9 secs. Auto Shutoff: 2.87039e-05
+28.0775% complete. Elapsed simulation time: 2.80775e-13 secs. Max time remaining: 2 mins, 7 secs. Auto Shutoff: 3.10461e-06
+100% complete. Max time remaining: 0 mins, 0 secs. Auto Shutoff: 2.68792e-07
+Early termination of simulation, the autoshutoff criteria are satisfied.
+Completed 2090 iterations, or 2.887893e-13s of Simulation Time
+Process 0 starting to collect data
+    collecting monitor data
+    collecting source data
+Finished collecting data
+Simulation completed successfully at: Ср дек 2 22:58:19 2026
+Peak CPU memory used in the simulation (GiB): 0.242570
+Overall wall time measurements in seconds: 52.385796
+  time to mesh and initialize: 0.536248
+  time to run FDTD simulation: 51.004160
+  time to checkpoint simulation: 0.000000
+  time to finalize data and save to files: 0.125356
+  miscellaneous time: 0.719992
+  FDTD solver speed on process 0 (Mnodes/s): 22.682272
+  total FDTD solver speed on 20 processes (Mnodes/s): 453.645446
+

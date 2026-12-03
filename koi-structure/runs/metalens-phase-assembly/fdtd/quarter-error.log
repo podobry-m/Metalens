@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\podob\Documents\tree\Metalens\koi-structure\runs\metalens-phase-assembly\continue_fdtd.py", line 24, in <module>
+    subprocess.run([sys.executable, '-u', str(root/'run_fdtd.py')], env=env, check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\podob\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Users\\podob\\AppData\\Local\\Programs\\Python\\Python313\\python.exe', '-u', 'C:\\Users\\podob\\Documents\\tree\\Metalens\\koi-structure\\runs\\metalens-phase-assembly\\run_fdtd.py']' returned non-zero exit status 4294967295.

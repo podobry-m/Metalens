@@ -1,0 +1,1 @@
+koi-structure/runs/metalens-phase-assembly/fdtd/quarter/raw-*.h5 filter=lfs diff=lfs merge=lfs -text

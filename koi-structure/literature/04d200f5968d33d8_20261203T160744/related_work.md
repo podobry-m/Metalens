@@ -1,0 +1,13 @@
+At high numerical aperture, the steep phase gradient near the lens edge makes the distribution of power among diffraction orders a design priority. Angle-selective metagratings and coupled antennas improve steering into the desired order, while reciprocal-lattice analysis shows where sampling creates parasitic orders and where phase-matched peripheral dimers can suppress them [1, 2, 3]. When losses persist after controlling diffraction orders, optimize element dimensions, boundaries or topology against a vector-field objective with minimum feature and gap constraints [7, 8, 9]. A fast approximate solver with adjoint gradients extends this strategy to large, multifunctional apertures [6]. If the application requires NA above one, design the lens and immersion geometry together using the refractive index and interfaces of the intended system [3, 4, 5]. Compare candidate designs at the same wavelength, illumination and focal integration radius, and report spot quality and parasitic power alongside efficiency [2, 4, 8].
+
+Compare a conventional phase-library lens and a design with optimized peripheral elements at the same NA, material and wavelength. For immersion imaging, verify performance through the intended liquid and interfaces. Use the same input-power normalization and focal integration radius, and record the point-spread function, Strehl ratio and unwanted diffraction. Evaluate bandwidth, field of view and polarization separately whenever they are application requirements.
+
+1. [A Metalens with a Near-Unity Numerical Aperture](https://doi.org/10.1021/acs.nanolett.8b00368)
+2. [Anti-aliased metasurfaces beyond the Nyquist limit](https://doi.org/10.1038/s41467-024-55095-z)
+3. [Metalenses with Polarization‐Insensitive Adaptive Nano‐Antennas](https://doi.org/10.1002/lpor.202200268)
+4. [Immersion Meta-Lenses at Visible Wavelengths for Nanoscale Imaging](https://doi.org/10.1021/acs.nanolett.7b00717)
+5. [Ultrahigh Numerical Aperture Metalens at Visible Wavelengths](https://doi.org/10.1021/acs.nanolett.8b01570)
+6. [Inverse design enables large-scale high-performance meta-optics reshaping virtual reality](https://doi.org/10.1038/s41467-022-29973-3)
+7. [Large-Scale Parametrized Metasurface Design Using Adjoint Optimization](https://doi.org/10.1021/acsphotonics.0c01058)
+8. [Shape optimization for high efficiency metasurfaces: theory and implementation](https://doi.org/10.1038/s41377-024-01629-5)
+9. [Toward High‐Efficiency Ultrahigh Numerical Aperture Freeform Metalens: From Vector Diffraction Theory to Topology Optimization](https://doi.org/10.1002/lpor.202200265)

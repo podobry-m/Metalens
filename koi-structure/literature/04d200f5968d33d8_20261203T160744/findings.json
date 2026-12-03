@@ -1,0 +1,128 @@
+[
+  {
+    "paper_title": "A Metalens with a Near-Unity Numerical Aperture",
+    "paper_url": "https://doi.org/10.1021/acs.nanolett.8b00368",
+    "solution_summary": "Angle-selective silicon metagratings direct light into the desired high-angle order.",
+    "answer": "Use asymmetric multi-element gratings where the phase gradient is steep. The authors report a diffraction-limited lens at 715 nm with air NA >0.99 under unpolarized illumination and demonstrate confocal imaging.",
+    "source_url": "https://arxiv.org/abs/1705.00895",
+    "source_scope": "Author preprint, abstract",
+    "quotes": [
+      {
+        "text": "diffractive elements able to efficiently bend light at angles as large as 82",
+        "why": "Angle-selective silicon metagratings direct light into the desired high-angle order."
+      }
+    ]
+  },
+  {
+    "paper_title": "Immersion Meta-Lenses at Visible Wavelengths for Nanoscale Imaging",
+    "paper_url": "https://doi.org/10.1021/acs.nanolett.7b00717",
+    "solution_summary": "Design the phase profile for the intended water or oil immersion geometry.",
+    "answer": "Compensating the optical path in the immersion configuration yielded diffraction-limited spots. The oil lens reached NA 1.1 and about 200 nm confocal imaging resolution, with reported Strehl ratios around 0.9 at 532 nm for the immersion designs.",
+    "source_url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.7b00717",
+    "source_scope": "Publisher abstract",
+    "quotes": [
+      {
+        "text": "their measured focal spot sizes are diffraction-limited with Strehl ratios of approximately 0.9 at 532 nm",
+        "why": "Design the phase profile for the intended water or oil immersion geometry."
+      }
+    ]
+  },
+  {
+    "paper_title": "Metalenses with Polarization‐Insensitive Adaptive Nano‐Antennas",
+    "paper_url": "https://doi.org/10.1002/lpor.202200268",
+    "solution_summary": "Polarization-insensitive dimers on a variable-pitch layout improve high-angle focusing.",
+    "answer": "Optimize multi-element antennas and their local spacing together for polarization-insensitive operation. The authors report efficiency of 42% at oil-immersion NA 1.48 and confocal imaging of a 300 nm-period grating at 532 nm.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/lpor.202200268",
+    "source_scope": "Publisher abstract",
+    "quotes": [
+      {
+        "text": "designing polarization-insensitive dimer nano-antennas and abandoning the principle of equally spaced unit cells",
+        "why": "Polarization-insensitive dimers on a variable-pitch layout improve high-angle focusing."
+      }
+    ]
+  },
+  {
+    "paper_title": "Anti-aliased metasurfaces beyond the Nyquist limit",
+    "paper_url": "https://doi.org/10.1038/s41467-024-55095-z",
+    "solution_summary": "Suppress unwanted orders with a reciprocal-lattice analysis and peripheral meta-dimers.",
+    "answer": "At 405 nm and NA 0.9, a hexagonal lattice with phase-matched peripheral dimers achieved 48.5% measured focusing efficiency versus 21.3% and 19.8% for the hexagonal and square controls. The reported metric integrates focal-plane flux over a radius of 5% of lens diameter.",
+    "source_url": "https://www.nature.com/articles/s41467-024-55095-z",
+    "source_scope": "Full article, Fig. 6",
+    "quotes": [
+      {
+        "text": "the replacement of a high NA part with a meta-dimer array can significantly reduce the distorted diffraction",
+        "why": "Suppress unwanted orders with a reciprocal-lattice analysis and peripheral meta-dimers."
+      }
+    ]
+  },
+  {
+    "paper_title": "Shape optimization for high efficiency metasurfaces: theory and implementation",
+    "paper_url": "https://doi.org/10.1038/s41377-024-01629-5",
+    "solution_summary": "Smooth adjoint shape updates improve library designs under fabrication constraints.",
+    "answer": "For a 1.55 µm metalens with nominal NA 0.92 and illumination-limited NA about 0.83, two simulated designs improved from 75% and 81% to 88% and 90% in absolute target-field efficiency. Experimental validation in the paper used metagratings.",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519467/",
+    "source_scope": "Full article, Fig. 5",
+    "quotes": [
+      {
+        "text": "the efficiency is substantially improved for both initial structures, reaching 88% and 90%",
+        "why": "Smooth adjoint shape updates improve library designs under fabrication constraints."
+      }
+    ]
+  },
+  {
+    "paper_title": "Toward High‐Efficiency Ultrahigh Numerical Aperture Freeform Metalens: From Vector Diffraction Theory to Topology Optimization",
+    "paper_url": "https://doi.org/10.1002/lpor.202200265",
+    "solution_summary": "Use vector diffraction to identify remaining losses and topology optimization to address them.",
+    "answer": "The authors identify vector-diffraction and evanescent-attenuation limits in their modeled regimes, then apply geometry-constrained freeform topology optimization to address losses associated with imperfect focusing and impedance mismatch.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/lpor.202200265",
+    "source_scope": "Publisher abstract, hardware validation unverified",
+    "quotes": [
+      {
+        "text": "the high-efficiency high-NA freeform metalens based on topology optimization is further demonstrated",
+        "why": "Use vector diffraction to identify remaining losses and topology optimization to address them."
+      }
+    ]
+  },
+  {
+    "paper_title": "Large-Scale Parametrized Metasurface Design Using Adjoint Optimization",
+    "paper_url": "https://doi.org/10.1021/acsphotonics.0c01058",
+    "solution_summary": "Optimize fabrication-friendly element parameters with full-device adjoint gradients.",
+    "answer": "Jointly optimize rectangular elements with full-wave forward and adjoint simulations to account for the response of the patterned device. The paper compares the resulting high-NA designs with a conventional library-based control.",
+    "source_url": "https://www.academia.edu/115601274/Large_Scale_Parametrized_Metasurface_Design_Using_Adjoint_Optimization",
+    "source_scope": "Author article and supplement, hosted copy",
+    "quotes": [
+      {
+        "text": "Both forward and adjoint simulations are performed using full-wave simulations of the entire metasurface.",
+        "why": "Optimize fabrication-friendly element parameters with full-device adjoint gradients."
+      }
+    ]
+  },
+  {
+    "paper_title": "Ultrahigh Numerical Aperture Metalens at Visible Wavelengths",
+    "paper_url": "https://doi.org/10.1021/acs.nanolett.8b01570",
+    "solution_summary": "Optimize crystalline-silicon nanobricks and use front immersion when NA above one is needed.",
+    "answer": "At 532 nm, optimized Pancharatnam–Berry nanobricks achieved 67% focusing efficiency in air at NA 0.98. The front-oil-immersion version reached NA 1.48 and 48%, with a measured 211 nm FWHM.",
+    "source_url": "https://eprints.whiterose.ac.uk/id/eprint/134118/1/Ultrahigh_Numerical_Aperture_Metalens_at_Visible_Wavelengths.pdf",
+    "source_scope": "Author manuscript, Fig. 5",
+    "quotes": [
+      {
+        "text": "This front-immersion metalens exhibits a focusing efficiency of 48%",
+        "why": "Optimize crystalline-silicon nanobricks and use front immersion when NA above one is needed."
+      }
+    ]
+  },
+  {
+    "paper_title": "Inverse design enables large-scale high-performance meta-optics reshaping virtual reality",
+    "paper_url": "https://doi.org/10.1038/s41467-022-29973-3",
+    "solution_summary": "Combine a fast approximate solver and adjoint optimization for large aperiodic meta-optics.",
+    "answer": "Use the scalable inverse-design framework when aperture size and multiple optical functions drive the design. The paper experimentally demonstrates complex-function meta-optics at NA 0.7.",
+    "source_url": "https://www.nature.com/articles/s41467-022-29973-3",
+    "source_scope": "Full article",
+    "quotes": [
+      {
+        "text": "experimental demonstration of meta-optics with high numerical aperture (NA = 0.7) and complex functionality",
+        "why": "Combine a fast approximate solver and adjoint optimization for large aperiodic meta-optics."
+      }
+    ]
+  }
+]

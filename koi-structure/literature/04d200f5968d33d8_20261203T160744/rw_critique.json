@@ -1,0 +1,12 @@
+{
+  "backend": "orchestrator_fallback",
+  "independent": false,
+  "score": null,
+  "pass": null,
+  "error": "PermissionError: [WinError 5] C:\\Program Files\\ResearcherOS\\resources\\server\\_internal\\.run",
+  "rounds": [],
+  "self_check": {
+    "citations": 9,
+    "revision": "Clarified when to use vector-field optimization and added a matched baseline and comparison metrics."
+  }
+}

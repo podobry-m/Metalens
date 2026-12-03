@@ -1,0 +1,47 @@
+{
+  "version": "2025 R2 (v252)",
+  "materials": [
+    "C:\\Users\\podob\\Yandex.Disk\\Achromatic\\aSiCH_material.mdf",
+    "SiO2 (Glass) - Palik"
+  ],
+  "wavelength_nm": 635,
+  "source": {
+    "type": "import E only",
+    "polarization": "x",
+    "diameter_um": 20,
+    "dz_um": -0.5,
+    "direction": "+z",
+    "sample_um": 0.05
+  },
+  "cases": {
+    "base": {
+      "padding_um": 1.5,
+      "mesh_accuracy": 1
+    },
+    "pml": {
+      "padding_um": 2.5,
+      "mesh_accuracy": 1
+    }
+  },
+  "max_time_fs": 1000,
+  "auto_shutoff_min": 1e-06,
+  "boundary": {
+    "x min": "Anti-Symmetric",
+    "y min": "Symmetric",
+    "x max": "PML",
+    "y max": "PML",
+    "z min": "PML",
+    "z max": "PML"
+  },
+  "focus_search_f": [
+    0.5,
+    1.5
+  ],
+  "focus_monitor_z_um": [
+    6.131020306102036,
+    16.333060918306106
+  ],
+  "origin_um": 1.03,
+  "reference": "Same source and region in homogeneous glass, monitor at z=0",
+  "command": "python build_fdtd.py"
+}

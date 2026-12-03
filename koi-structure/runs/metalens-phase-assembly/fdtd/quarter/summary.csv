@@ -1,0 +1,5 @@
+period_nm,z_star_um,eta,dz_pml_um,deta_pml,status,xy,xz
+300,8.57171451437146,0.5597759484616804,-0.08001600480160143,0.002098519463160531,interior,focus-300-xy.png,focus-300-xz.png
+350,8.57171451437146,0.517080561459068,,,interior,focus-350-xy.png,focus-350-xz.png
+400,8.57171451437146,0.4412190465990162,,,interior,focus-400-xy.png,focus-400-xz.png
+450,8.466693508069358,0.3742194856260875,,,interior,focus-450-xy.png,focus-450-xz.png

@@ -1,0 +1,13 @@
+[
+  {
+    "run_id": "04d200f5968d33d8_20261203T160744",
+    "query_hash": "04d200f5968d33d8",
+    "question": "How can high-numerical-aperture metalenses be improved?",
+    "created_at": "2026-12-03T16:07:44Z",
+    "count": 9,
+    "status": "staged",
+    "cluster_backend": "cursor_chat",
+    "path": "literature/04d200f5968d33d8_20261203T160744",
+    "report_markdown": "literature/04d200f5968d33d8_20261203T160744/report.md"
+  }
+]

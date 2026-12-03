@@ -1,0 +1,8 @@
+model,wall_s,final_reported_auto_shutoff,engine_log
+reference,38.947798,9.9843e-07,reference_p0.log
+lens-300,236.919646,9.21768e-07,lens-300_p0.log
+lens-350,215.583854,7.80553e-07,lens-350_p0.log
+lens-400,155.638099,7.97169e-07,lens-400_p0.log
+lens-450,106.551513,7.85533e-07,lens-450_p0.log
+reference-pml,52.385796,2.68792e-07,reference-pml_p0.log
+lens-300-pml,379.621562,9.85324e-07,lens-300-pml_p0.log

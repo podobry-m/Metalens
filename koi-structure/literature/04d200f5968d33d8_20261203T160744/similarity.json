@@ -1,0 +1,85 @@
+{
+  "backend": "orchestrator_fallback",
+  "edges": [
+    {
+      "a": "A Metalens with a Near-Unity Numerical Aperture",
+      "b": "Anti-aliased metasurfaces beyond the Nyquist limit",
+      "similar_votes": 0,
+      "dissimilar_votes": 0,
+      "mean_confidence": null,
+      "rationales": [
+        "Both use phase-coherent high-angle scatterers at the perimeter."
+      ]
+    },
+    {
+      "a": "A Metalens with a Near-Unity Numerical Aperture",
+      "b": "Metalenses with Polarization‐Insensitive Adaptive Nano‐Antennas",
+      "similar_votes": 0,
+      "dissimilar_votes": 0,
+      "mean_confidence": null,
+      "rationales": [
+        "Both use multi-element scatterers to steer high-angle visible light."
+      ]
+    },
+    {
+      "a": "Anti-aliased metasurfaces beyond the Nyquist limit",
+      "b": "Metalenses with Polarization‐Insensitive Adaptive Nano‐Antennas",
+      "similar_votes": 0,
+      "dissimilar_votes": 0,
+      "mean_confidence": null,
+      "rationales": [
+        "Both tailor dimers for high-angle steering."
+      ]
+    },
+    {
+      "a": "Immersion Meta-Lenses at Visible Wavelengths for Nanoscale Imaging",
+      "b": "Ultrahigh Numerical Aperture Metalens at Visible Wavelengths",
+      "similar_votes": 0,
+      "dissimilar_votes": 0,
+      "mean_confidence": null,
+      "rationales": [
+        "Both use liquid immersion to reach NA above one."
+      ]
+    },
+    {
+      "a": "Immersion Meta-Lenses at Visible Wavelengths for Nanoscale Imaging",
+      "b": "Metalenses with Polarization‐Insensitive Adaptive Nano‐Antennas",
+      "similar_votes": 0,
+      "dissimilar_votes": 0,
+      "mean_confidence": null,
+      "rationales": [
+        "Both demonstrate immersion confocal imaging."
+      ]
+    },
+    {
+      "a": "Large-Scale Parametrized Metasurface Design Using Adjoint Optimization",
+      "b": "Shape optimization for high efficiency metasurfaces: theory and implementation",
+      "similar_votes": 0,
+      "dissimilar_votes": 0,
+      "mean_confidence": null,
+      "rationales": [
+        "Both use adjoint gradients to refine geometry under fabrication constraints."
+      ]
+    },
+    {
+      "a": "Shape optimization for high efficiency metasurfaces: theory and implementation",
+      "b": "Toward High‐Efficiency Ultrahigh Numerical Aperture Freeform Metalens: From Vector Diffraction Theory to Topology Optimization",
+      "similar_votes": 0,
+      "dissimilar_votes": 0,
+      "mean_confidence": null,
+      "rationales": [
+        "Both optimize freeform geometry against full-vector optical behavior with geometric constraints."
+      ]
+    },
+    {
+      "a": "Inverse design enables large-scale high-performance meta-optics reshaping virtual reality",
+      "b": "Large-Scale Parametrized Metasurface Design Using Adjoint Optimization",
+      "similar_votes": 0,
+      "dissimilar_votes": 0,
+      "mean_confidence": null,
+      "rationales": [
+        "Both use device-level adjoint design with distinct forward models."
+      ]
+    }
+  ]
+}

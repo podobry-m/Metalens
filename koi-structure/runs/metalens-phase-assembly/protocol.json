@@ -1,0 +1,53 @@
+{
+  "expected": {
+    "periods_nm": [
+      300,
+      350,
+      400,
+      450
+    ],
+    "height_nm": 530,
+    "wavelength_nm": 635,
+    "source": "Normal incidence, +z, x-polarized plane wave",
+    "phase": "Phase of the area-averaged transmitted Ex relative to bare glass",
+    "monitor_z_nm": 1030,
+    "unique_pairs": 135,
+    "phase_range_deg": "[0,360)",
+    "transmission_range": "[0,1]"
+  },
+  "actual": {
+    "periods_nm": [
+      300,
+      350,
+      400,
+      450
+    ],
+    "height_nm": 530,
+    "wavelength_nm": 635,
+    "source": "Normal incidence, +z, x-polarized plane wave",
+    "phase": "Phase of the area-averaged transmitted Ex relative to bare glass",
+    "monitor_z_nm": 1030,
+    "unique_pairs": 135,
+    "phase_extrema_deg": [
+      0.32504816913971474,
+      359.9290511974706
+    ],
+    "transmission_extrema": [
+      0.2893799552115642,
+      0.9922165861558827
+    ]
+  },
+  "focal_length_nm": 10202.040612204071,
+  "aperture_radius_nm": 10000,
+  "phase_offset_rad": 0,
+  "input_sha256": {
+    "library.csv": "607dad609caaef7c256e6188e34eeb03a6f7f1dcbd4742a386616bc1a4e196f9",
+    "protocol.json": "4d4515a1ab604a363dfb366ece685510ce5c22881989e492c3bbcbf0d21f0b9b"
+  },
+  "layout_counts": {
+    "300": 3505,
+    "350": 2561,
+    "400": 1961,
+    "450": 1565
+  }
+}
